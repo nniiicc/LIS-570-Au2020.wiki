@@ -3,10 +3,11 @@ Welcome to the LIS-570-Au2020 wiki!
 ## Meeting Agendas 
 - [[TA Intro]]
 - [[10.02 TA Meeting]]
+- [[10.09 TA Meeting]]
 
 ## Course Docs 
-- [[Assignment 1 - Rubrics]]
-- [[Assignment 2 - Procedure description]]
+- [[Assignment 1 - Rubrics]](https://github.com/nniiicc/LIS-570-Au2020/issues/9)
+- [[Assignment 2 - Procedure description]](https://github.com/nniiicc/LIS-570-Au2020/issues/10)
 
 ## Discussion Section Agendas 
 Let's assume that the discussion sections can work like this: 
@@ -14,8 +15,8 @@ Let's assume that the discussion sections can work like this:
 - Preview the next topic and seed some info about the authors, topical importance to LIS, etc
 - In both looking back and forward the discussion section can provide a bridge to connect the two topics - creating coherence for the course from week to week. 
 
-- [[Week 1]]
-- [[Week 2]]
+- [[Week 1]]((https://github.com/nniiicc/LIS-570-Au2020/issues/6)
+- [[Week 2]]()
 - [[Week 3]]
 - [[Week 4]]
 - [[Week 5]]
