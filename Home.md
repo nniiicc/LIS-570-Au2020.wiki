@@ -15,7 +15,7 @@ Let's assume that the discussion sections can work like this:
 - Preview the next topic and seed some info about the authors, topical importance to LIS, etc
 - In both looking back and forward the discussion section can provide a bridge to connect the two topics - creating coherence for the course from week to week. 
 
-- [Week 1]((https://github.com/nniiicc/LIS-570-Au2020/issues/6)
+- [Week 1](https://github.com/nniiicc/LIS-570-Au2020/issues/6)
 - [Week 2]()
 - [[Week 3]]
 - [[Week 4]]
