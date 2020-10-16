@@ -4,6 +4,7 @@ Welcome to the LIS-570-Au2020 wiki!
 - [[TA Intro]]
 - [[10.02 TA Meeting]]
 - [[10.09 TA Meeting]]
+- [[10.16 TA Meeting]]
 
 ## Course Docs 
 - [[Assignment 1 - Rubrics]](https://github.com/nniiicc/LIS-570-Au2020/issues/9)
