@@ -7,10 +7,12 @@ Welcome to the LIS-570-Au2020 wiki!
 - [[10.16 TA Meeting]]
 - [[10.23 TA Meeting]]
 - [[10.30 TA Meeting]]
+- [[11.13 TA Meeting]] 
 
 ## Course Docs 
-- [[Assignment 1 - Rubrics]](https://github.com/nniiicc/LIS-570-Au2020/issues/9)
-- [[Assignment 2 - Procedure description]](https://github.com/nniiicc/LIS-570-Au2020/issues/10)
+- [Assignment 1 - Rubrics](https://github.com/nniiicc/LIS-570-Au2020/issues/9)
+- [Assignment 2 - Procedure description](https://github.com/nniiicc/LIS-570-Au2020/issues/10)
+- [Assignment 3 - Rubric](https://docs.google.com/document/d/1VRDzCVeyczYuoEXqFph2hglpjaLgwaZe7UVkJjvrGaU/edit) 
 
 ## Discussion Section Agendas 
 Let's assume that the discussion sections can work like this: 
