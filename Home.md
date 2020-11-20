@@ -9,7 +9,7 @@ Welcome to the LIS-570-Au2020 wiki!
 - [[10.30 TA Meeting]]
 - [[11.13 TA Meeting]] 
 - [[11.20 TA Meeting]] 
-
+- [[11.27 TA Meeting]] 
 ## Course Docs 
 
 - [Assignment 2 - Procedure description](https://github.com/nniiicc/LIS-570-Au2020/issues/10)
