@@ -11,9 +11,17 @@ Welcome to the LIS-570-Au2020 wiki!
 - [[11.20 TA Meeting]] 
 
 ## Course Docs 
-- [Assignment 1 - Rubrics](https://github.com/nniiicc/LIS-570-Au2020/issues/9)
+
 - [Assignment 2 - Procedure description](https://github.com/nniiicc/LIS-570-Au2020/issues/10)
+
+Draft Rubrics
+- [Assignment 1 - Rubrics](https://github.com/nniiicc/LIS-570-Au2020/issues/9)
 - [Assignment 3 - Rubric](https://docs.google.com/document/d/1VRDzCVeyczYuoEXqFph2hglpjaLgwaZe7UVkJjvrGaU/edit) 
+
+Final Assignment Rubrics 
+- [Assignment 1](https://docs.google.com/document/d/1eLn71h5S2C66xZ9jnG5psh9PiQ9odoXXFsfHFlaLDD4/edit)
+- [Assignment 2](https://docs.google.com/document/d/1u3r-PfL6l-zg6gzN0XvP2rsmiUkypT9FwFwCA77VZfw/edit)
+- [Assignment 3](https://docs.google.com/document/d/1uz78tyZ4eQQHk-BQxSOBh7MNKoDfyirasLAqwmZt8Dg/edit?usp=sharing)
 
 ## Discussion Section Agendas 
 Let's assume that the discussion sections can work like this: 
